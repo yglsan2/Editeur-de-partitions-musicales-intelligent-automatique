@@ -1,0 +1,14 @@
+/home/benjisan/score-editor/build/CMakeFiles/score_core.dir
+/home/benjisan/score-editor/build/CMakeFiles/notation_renderer.dir
+/home/benjisan/score-editor/build/CMakeFiles/score_audio.dir
+/home/benjisan/score-editor/build/CMakeFiles/score_editor.dir
+/home/benjisan/score-editor/build/CMakeFiles/edit_cache.dir
+/home/benjisan/score-editor/build/CMakeFiles/rebuild_cache.dir
+/home/benjisan/score-editor/build/CMakeFiles/score_core_autogen_timestamp_deps.dir
+/home/benjisan/score-editor/build/CMakeFiles/score_core_autogen.dir
+/home/benjisan/score-editor/build/CMakeFiles/notation_renderer_autogen_timestamp_deps.dir
+/home/benjisan/score-editor/build/CMakeFiles/notation_renderer_autogen.dir
+/home/benjisan/score-editor/build/CMakeFiles/score_audio_autogen_timestamp_deps.dir
+/home/benjisan/score-editor/build/CMakeFiles/score_audio_autogen.dir
+/home/benjisan/score-editor/build/CMakeFiles/score_editor_autogen_timestamp_deps.dir
+/home/benjisan/score-editor/build/CMakeFiles/score_editor_autogen.dir

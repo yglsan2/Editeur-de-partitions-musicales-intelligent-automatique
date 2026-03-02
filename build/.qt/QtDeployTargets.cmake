@@ -1,0 +1,8 @@
+set(__QT_DEPLOY_TARGET_score_core_FILE /home/benjisan/score-editor/build/libscore_core.a)
+set(__QT_DEPLOY_TARGET_score_core_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_notation_renderer_FILE /home/benjisan/score-editor/build/libnotation_renderer.a)
+set(__QT_DEPLOY_TARGET_notation_renderer_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_score_audio_FILE /home/benjisan/score-editor/build/libscore_audio.a)
+set(__QT_DEPLOY_TARGET_score_audio_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_score_editor_FILE /home/benjisan/score-editor/build/score_editor)
+set(__QT_DEPLOY_TARGET_score_editor_TYPE EXECUTABLE)

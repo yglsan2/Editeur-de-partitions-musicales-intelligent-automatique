@@ -1,0 +1,2 @@
+/usr/bin/ar qc libscore_core.a CMakeFiles/score_core.dir/score_core_autogen/mocs_compilation.cpp.o CMakeFiles/score_core.dir/src/core/score.cpp.o CMakeFiles/score_core.dir/src/core/measure.cpp.o CMakeFiles/score_core.dir/src/core/staff.cpp.o CMakeFiles/score_core.dir/src/core/duration.cpp.o CMakeFiles/score_core.dir/src/core/pitch.cpp.o
+/usr/bin/ranlib libscore_core.a

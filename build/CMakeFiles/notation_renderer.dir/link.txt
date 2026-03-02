@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnotation_renderer.a CMakeFiles/notation_renderer.dir/notation_renderer_autogen/mocs_compilation.cpp.o CMakeFiles/notation_renderer.dir/src/renderer/notationrenderer.cpp.o CMakeFiles/notation_renderer.dir/src/renderer/notationpainter.cpp.o
+/usr/bin/ranlib libnotation_renderer.a

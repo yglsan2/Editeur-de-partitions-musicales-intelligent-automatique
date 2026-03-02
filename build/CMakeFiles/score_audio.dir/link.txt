@@ -1,0 +1,2 @@
+/usr/bin/ar qc libscore_audio.a CMakeFiles/score_audio.dir/score_audio_autogen/mocs_compilation.cpp.o CMakeFiles/score_audio.dir/src/audio/soundbank.cpp.o CMakeFiles/score_audio.dir/src/audio/synth_engine.cpp.o CMakeFiles/score_audio.dir/src/audio/playback_clock.cpp.o
+/usr/bin/ranlib libscore_audio.a
